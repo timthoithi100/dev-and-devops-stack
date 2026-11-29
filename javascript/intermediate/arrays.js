@@ -1,3 +1,7 @@
+// Arrays in Depth — map, filter, reduce, find, some, every
+// An array is a data structure that can hold multiple values, typically of the same type, in a single variable.
+// Arrays are ordered collections, meaning that the order of elements is preserved, and they can be accessed using an index.
+
 const nums = [1, 2, 3, 4, 5, 6];
 
 // Using map to create a new array with each number doubled
