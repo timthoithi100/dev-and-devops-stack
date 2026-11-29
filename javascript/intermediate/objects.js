@@ -1,3 +1,8 @@
+// Objects - They are collections of key-value pairs,
+// where keys are strings (or Symbols) and values can be any data type,
+// including other objects or functions.
+// Objects are used to store and organize data in a structured way.
+
 // Destructuring values out of an object
 const user = { name: "Tim", age: 25, role: "developer" };
 const { name: userName, age: userAge } = user;
